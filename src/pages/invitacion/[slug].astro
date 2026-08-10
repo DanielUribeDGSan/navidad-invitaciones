@@ -1,0 +1,27 @@
+---
+import '@fontsource/montserrat/400.css';
+import '@fontsource/montserrat/500.css';
+import '@fontsource/montserrat/600.css';
+import '@fontsource/montserrat/700.css';
+import '@fontsource/montserrat/800.css';
+import GuestInvitation from '../../components/GuestInvitation';
+import { guests } from '../../data/guests';
+import '../../styles/global.css';
+
+export function getStaticPaths() {
+  return guests.map((guest) => ({ params: { slug: guest.slug }, props: { guest } }));
+}
+
+const { guest } = Astro.props;
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={`Invitación personal de Navidad para ${guest.name}.`} />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎄</text></svg>" />
+    <title>{guest.name} · Invitación de Navidad</title>
+  </head>
+  <body><GuestInvitation guest={guest} client:load /></body>
+</html>
