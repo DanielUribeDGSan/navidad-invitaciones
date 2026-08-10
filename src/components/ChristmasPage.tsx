@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { CalendarDays, ChevronLeft, ChevronRight, Clock3, ExternalLink, MapPin, Pause, Play, Snowflake, Volume2, VolumeX } from 'lucide-react';
 import { cabinPhotos as photos, guests } from '../data/guests';
+import BankAccount from './BankAccount';
 const money = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN', minimumFractionDigits: 2, maximumFractionDigits: 3 });
 
 export default function ChristmasPage() {
@@ -109,6 +110,7 @@ export default function ChristmasPage() {
                 <a className="flex h-12 items-center justify-center gap-2 rounded-full bg-[#c45849] text-[10px] font-bold tracking-[.16em] uppercase shadow-[0_10px_25px_rgba(145,55,45,.35)] transition hover:bg-[#da6656]" href="https://maps.app.goo.gl/Uj2xVWX96sSvhEco6" target="_blank" rel="noreferrer">Ir al lugar <ExternalLink className="h-4 w-4"/></a>
                 <div className="my-6 border-t border-white/10"/><div className="flex items-end justify-between"><Label>Costo total</Label><p className="text-xl font-extrabold tracking-[-.04em] text-[#f1cd8c]">$16,515.94 <span className="text-[9px] font-semibold tracking-wider text-white/40">MXN</span></p></div>
                 <div className="my-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div className="h-full w-1/5 rounded-full bg-[#c95b4b]"/></div><div className="flex justify-between"><div><Label>Pagado</Label><b className="text-xs">$3,303.19</b></div><div className="text-right"><Label>Faltante</Label><b className="text-xs">$13,212.75</b></div></div>
+                <BankAccount />
                 <div className="mt-6 flex items-center gap-3 rounded-2xl border border-[#d8ad65]/20 bg-[#173936] p-4"><CalendarDays className="h-5 w-5 text-[#e2b86f]"/><div><Label>Fecha límite de pago</Label><b className="text-sm">1 de diciembre</b></div></div>
                 <p className="mt-4 text-[9px] leading-4 text-white/35">* Los importes corresponden únicamente al hospedaje en la cabaña.</p>
               </div>

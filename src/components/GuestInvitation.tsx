@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, CalendarDays, ChevronLeft, ChevronRight, ExternalLink, Images, MapPin, Pause, Play, Snowflake, X } from 'lucide-react';
 import type { Guest } from '../data/guests';
 import { cabinPhotos } from '../data/guests';
+import BankAccount from './BankAccount';
 
 interface GuestInvitationProps { guest: Guest }
 const money = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN', minimumFractionDigits: 2, maximumFractionDigits: 3 });
@@ -70,6 +71,7 @@ export default function GuestInvitation({ guest }: GuestInvitationProps) {
               <p className="text-[9px] font-bold tracking-[.2em] text-white/40 uppercase">Aportación asignada</p><p className="mt-2 text-3xl font-extrabold tracking-[-.05em] text-[#f0c87f]">{money.format(guest.amount)}</p>
               <div className="my-6 h-px bg-white/10"/><div className="grid grid-cols-2 gap-5"><Value label="Pagado" value={money.format(paid)}/><Value label="Saldo pendiente" value={money.format(remaining)} highlight/></div>
               <div className="my-6 h-1.5 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full bg-[#c95a4b] transition-all" style={{ width: `${paidPercentage}%` }}/></div>
+              <BankAccount />
               <div className="rounded-2xl border border-[#e0b56c]/20 bg-[#173b37] p-4"><span className="flex items-center gap-2 text-[8px] font-bold tracking-[.16em] text-white/40 uppercase"><CalendarDays className="h-4 w-4 text-[#e3b66d]"/>Fecha límite de pago</span><strong className="mt-2 block text-sm">1 de diciembre de 2026</strong></div>
               <div className="my-6 h-px bg-white/10"/>
               <div className="grid grid-cols-2 gap-4"><Value label="Llegada" value="Jue 24 · 3:00 p.m."/><Value label="Salida" value="Sáb 26 · 12:00 p.m."/></div>
