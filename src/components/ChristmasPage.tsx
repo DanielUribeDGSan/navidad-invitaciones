@@ -78,7 +78,7 @@ export default function ChristmasPage() {
       </header>
 
       <section id="invitados" className="relative bg-[radial-gradient(circle_at_20%_0%,#173e38_0%,#081d1f_50%)] px-5 py-20 sm:px-8 lg:py-28">
-        <div className="mx-auto max-w-7xl">
+        <div className="relative z-10 mx-auto max-w-7xl">
           <div className="mb-12 flex flex-col gap-7 border-b border-white/10 pb-9 md:flex-row md:items-end md:justify-between">
             <div><p className="text-[10px] font-bold tracking-[.3em] text-[#d7aa63] uppercase">Nuestra mesa está lista</p><h2 className="mt-3 text-4xl font-extrabold tracking-[-.04em] sm:text-6xl">Los invitados</h2></div>
             <div className="flex flex-wrap items-center gap-3 text-[10px] font-semibold tracking-[.12em] uppercase"><span className="rounded-full border border-white/10 bg-white/5 px-4 py-2.5">14 huéspedes</span><span className="rounded-full border border-white/10 bg-white/5 px-4 py-2.5">1 niño</span><span className="rounded-full border border-white/10 bg-white/5 px-4 py-2.5">2 mascotas</span></div>
@@ -86,10 +86,11 @@ export default function ChristmasPage() {
 
           <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1.45fr)_minmax(360px,.75fr)]">
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5">
-              {guests.map((guest, index) => <a href={`/invitacion/${guest.slug}`} key={guest.name} className="guest-card group relative overflow-hidden rounded-[24px] border border-white/10 bg-[#112d2c] p-3 shadow-[0_20px_50px_rgba(0,0,0,.22)] transition duration-300 hover:-translate-y-1 hover:border-[#d7aa63]/40 sm:p-4" aria-label={`Abrir invitación de ${guest.name}`}>
-                <div className={`relative flex aspect-[1/1.04] items-center justify-center overflow-hidden rounded-[18px] bg-gradient-to-br ${guest.tone}`}>
-                  <span className="absolute top-0 h-[32%] w-px bg-[#e5c58a]/80"/><div className="ornament relative grid aspect-square w-[55%] place-items-center rounded-full border border-white/25 bg-gradient-to-br from-white/30 to-transparent text-xl font-bold tracking-[-.05em] text-white shadow-[0_18px_28px_rgba(0,0,0,.3)] before:absolute before:-top-4 before:h-5 before:w-5 before:rounded-t-md before:border before:border-[#f4d99d]/60 before:bg-[#bb8b47] sm:text-2xl">{guest.ornament}</div>
-                  <span className="absolute right-3 top-3 text-[10px] text-white/55">{String(index + 1).padStart(2, '0')}</span><div className="absolute inset-x-0 bottom-0 h-[18%] rounded-[50%_50%_0_0] bg-[#f4ead8] shadow-[0_-4px_12px_rgba(255,255,255,.2)]"/>
+              {guests.map((guest, index) => <a href={`/invitacion/${guest.slug}`} key={guest.name} className={`guest-card guest-card-${index + 1} group relative overflow-hidden rounded-[24px] border border-[#d6ab67]/20 p-3 shadow-[0_24px_60px_rgba(0,0,0,.4)] backdrop-blur-md transition duration-300 hover:-translate-y-1 hover:border-[#d7aa63]/50 sm:p-4`} aria-label={`Abrir invitación de ${guest.name}`}>
+                <div className={`ornament-scene ornament-scene-${index + 1} relative flex aspect-[1/1.04] items-center justify-center overflow-hidden rounded-[18px] border border-white/8`}>
+                  <div className="card-snow" aria-hidden="true">{Array.from({ length: 12 }, (_, snowIndex) => <i key={snowIndex} style={{ '--left': `${(snowIndex * 37 + index * 11) % 100}%`, '--delay': `${-(snowIndex % 6)}s`, '--duration': `${5 + (snowIndex % 5)}s` } as React.CSSProperties}/>)}</div>
+                  <span className="ornament-thread"/><div className={`ornament ornament-${index + 1}`}><span className="ornament-initials">{guest.ornament}</span></div>
+                  <span className="absolute right-3 top-3 text-[10px] text-white/40">{String(index + 1).padStart(2, '0')}</span><div className="absolute inset-x-0 bottom-0 h-[14%] rounded-[50%_50%_0_0] bg-[#eee3d0] shadow-[0_-7px_20px_rgba(255,255,255,.16)]"/>
                 </div>
                 <div className="px-1 pb-1 pt-4"><p className="min-h-10 text-xs font-bold leading-5 sm:text-sm">{guest.name}</p><p className="mt-1 text-[10px] font-semibold tracking-wide text-[#e2b86f]">{money.format(guest.amount)}</p></div>
                 <span className="absolute right-5 bottom-5 text-[8px] font-bold tracking-[.15em] text-white/30 uppercase transition group-hover:text-[#e2b86f]">Abrir →</span>

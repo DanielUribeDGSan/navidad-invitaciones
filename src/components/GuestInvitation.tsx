@@ -18,7 +18,7 @@ export default function GuestInvitation({ guest }: GuestInvitationProps) {
 
   useEffect(() => {
     if (!opened) return undefined;
-    const revealTimer = window.setTimeout(() => setRevealed(true), 1650);
+    const revealTimer = window.setTimeout(() => setRevealed(true), 3000);
     return () => window.clearTimeout(revealTimer);
   }, [opened]);
 
@@ -38,7 +38,7 @@ export default function GuestInvitation({ guest }: GuestInvitationProps) {
       <div className="tree-lights pointer-events-none absolute inset-x-0 top-0 z-[2] h-[150vh]" aria-hidden="true">{Array.from({ length: 24 }, (_, index) => <i key={index}/>)}</div>
       {revealed && <div className="santa-flight pointer-events-none fixed top-[19%] z-[4]" aria-hidden="true"><img src="/characters/santa-sleigh.png" alt="" /></div>}
 
-      <div className={`envelope-stage fixed inset-0 z-40 grid place-items-center overflow-hidden bg-[radial-gradient(circle_at_center,#174b43_0%,#0b2d2a_48%,#041719_100%)] px-5 transition duration-1000 ${revealed ? 'pointer-events-none scale-110 opacity-0' : 'opacity-100'}`}>
+      <div className={`envelope-stage fixed inset-0 z-40 grid place-items-center overflow-hidden bg-[radial-gradient(circle_at_center,#174b43_0%,#0b2d2a_48%,#041719_100%)] px-5 transition-all duration-[1250ms] ease-[cubic-bezier(.22,.75,.25,1)] ${revealed ? 'pointer-events-none scale-[1.04] opacity-0 blur-sm' : 'scale-100 opacity-100 blur-0'}`}>
         <button type="button" onClick={() => setOpened(true)} disabled={opened} className={`envelope text-white ${opened ? 'is-open' : ''}`} aria-label={`Abrir invitación de ${guest.name}`}>
           <div className="envelope-letter">
             <img src="/hero-v2.png" alt="" />
@@ -53,7 +53,7 @@ export default function GuestInvitation({ guest }: GuestInvitationProps) {
         </button>
       </div>
 
-      <section className={`relative z-10 mx-auto min-h-screen max-w-7xl px-5 py-6 transition duration-1000 sm:px-8 lg:px-10 ${revealed ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}>
+      <section className={`relative z-10 mx-auto min-h-screen max-w-7xl origin-center px-5 py-6 transition-all duration-[1250ms] ease-[cubic-bezier(.22,.75,.25,1)] sm:px-8 lg:px-10 ${revealed ? 'translate-y-0 scale-100 opacity-100' : 'translate-y-4 scale-[.985] opacity-0'}`}>
         <nav className="flex items-center justify-between"><a href="/" className="flex items-center gap-2 text-[9px] font-bold tracking-[.16em] text-white/60 uppercase transition hover:text-white"><ArrowLeft className="h-4 w-4"/>Volver</a><span className="flex items-center gap-2 text-[10px] font-bold tracking-[.16em] uppercase"><Snowflake className="h-4 w-4 text-[#e2b56b]"/>Navidad 2026</span></nav>
 
         <div className="grid min-h-[calc(100vh-70px)] items-center gap-8 py-10 lg:grid-cols-[1.1fr_.9fr] lg:gap-14">
