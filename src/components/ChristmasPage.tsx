@@ -70,7 +70,7 @@ export default function ChristmasPage() {
           <div className="ml-auto hidden items-center gap-10 text-[10px] font-semibold tracking-[.24em] text-white/70 uppercase sm:flex"><a className="transition hover:text-white" href="#invitados">Invitados</a><a className="transition hover:text-white" href="#cabana">La cabaña</a></div>
         </nav>
         <button type="button" onClick={toggleMusic} className="fixed bottom-5 right-5 z-[60] flex h-12 items-center gap-2 rounded-full border border-white/15 bg-[#123833]/90 px-4 text-[9px] font-bold tracking-[.14em] uppercase shadow-2xl backdrop-blur-md transition hover:scale-105" aria-label={musicPlaying ? 'Silenciar música navideña' : 'Reproducir música navideña'}>{musicPlaying ? <Volume2 className="h-4 w-4 text-[#efbd6d]"/> : <VolumeX className="h-4 w-4 text-[#efbd6d]"/>}<span className="hidden sm:inline">{musicPlaying ? 'Música activa' : 'Activar música'}</span></button>
-        <div className="relative z-10 mx-auto flex max-w-4xl flex-col items-center px-6 pt-14 text-center sm:pt-20 lg:pt-24">
+        <div className="santa-safe-copy relative z-10 mx-auto flex max-w-4xl flex-col items-center px-6 pt-14 text-center sm:pt-20 lg:pt-24">
           <p className="flex items-center gap-4 text-[10px] font-bold tracking-[.38em] text-[#e3b56b] uppercase before:h-px before:w-10 before:bg-[#e3b56b]/60 after:h-px after:w-10 after:bg-[#e3b56b]/60">Una noche para recordar</p>
           <h1 className="mt-7 text-5xl leading-[.94] font-extrabold tracking-[-.06em] text-[#fff8eb] sm:text-7xl lg:text-[92px]">Navidad<br/><span className="text-[#efb861]">en familia</span></h1>
           <p className="mt-6 max-w-lg text-sm font-medium tracking-wide text-white/75 sm:text-base">El mejor regalo es volver a encontrarnos.</p>
