@@ -33,9 +33,8 @@ body{margin:0;background:#071b1d}
 .tree-lights i:nth-child(22){left:86%;top:74%}
 .tree-lights i:nth-child(23){left:96%;top:66%}
 .tree-lights i:nth-child(24){left:2%;top:72%}
-.santa-flight{left:-34rem;width:32rem;filter:drop-shadow(0 10px 8px rgba(0,0,0,.45));animation:santaCross 38s linear 2s infinite;will-change:transform}
+.santa-flight{left:-34rem;width:32rem;filter:drop-shadow(0 10px 8px rgba(0,0,0,.5)) drop-shadow(0 0 14px rgba(191,39,44,.72)) drop-shadow(0 0 30px rgba(121,16,24,.58));animation:santaCross 38s linear 2s infinite;will-change:transform}
 .santa-flight img{display:block;width:100%;height:auto}
-.santa-safe-copy{text-shadow:0 2px 5px rgba(32,4,5,.95),0 0 14px rgba(154,28,35,.88),0 0 32px rgba(111,12,20,.72)}
 .elf-walk{left:-9rem;width:8rem;filter:drop-shadow(0 8px 5px rgba(0,0,0,.4));animation:elfWalk 38s linear infinite;will-change:transform}
 .elf-walk img{display:block;width:100%;height:auto}
 .elf-two{width:6.8rem;opacity:.88;animation-delay:-19s}

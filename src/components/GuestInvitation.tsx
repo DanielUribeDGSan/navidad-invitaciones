@@ -58,7 +58,7 @@ export default function GuestInvitation({ guest }: GuestInvitationProps) {
         <nav className="flex items-center justify-between"><a href="/" className="flex items-center gap-2 text-[9px] font-bold tracking-[.16em] text-white/60 uppercase transition hover:text-white"><ArrowLeft className="h-4 w-4"/>Volver</a><span className="flex items-center gap-2 text-[10px] font-bold tracking-[.16em] uppercase"><Snowflake className="h-4 w-4 text-[#e2b56b]"/>Navidad 2026</span></nav>
 
         <div className="grid min-h-[calc(100vh-70px)] items-center gap-8 py-10 lg:grid-cols-[1.1fr_.9fr] lg:gap-14">
-          <div className="santa-safe-copy max-w-2xl">
+          <div className="max-w-2xl">
             <p className="text-[10px] font-bold tracking-[.34em] text-[#e7ba70] uppercase">Estás cordialmente invitado</p>
             <h1 className="mt-5 text-5xl leading-[.9] font-extrabold tracking-[-.06em] sm:text-7xl lg:text-[88px]">{guest.name.split(' ')[0]},<br/><span className="text-[#efb65f]">celebremos juntos</span></h1>
             <p className="mt-7 max-w-lg text-sm leading-7 text-white/65">Esta Navidad queremos compartir contigo una estancia especial entre familia, luces cálidas y momentos que se quedan para siempre.</p>
