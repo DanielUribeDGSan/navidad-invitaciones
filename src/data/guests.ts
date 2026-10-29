@@ -11,7 +11,7 @@ export const guests: Guest[] = [
   { name: 'Claudia Uribe', slug: 'claudia-uribe', amount: 6257.47, paid: 1651.595, ornament: 'CU' },
   { name: 'Rodrigo Calderon', slug: 'rodrigo-calderon', amount: 445, ornament: 'RC' },
   { name: 'Rodrigo Uribe', slug: 'rodrigo-uribe', amount: 445, ornament: 'RU' },
-  { name: 'Veronica Ferreyra', slug: 'veronica-ferreyra', amount: 445, ornament: 'VF' },
+  { name: 'Veronica Ferreyra', slug: 'veronica-ferreyra', amount: 445, paid: 445, ornament: 'VF' },
   { name: 'Diego Calderon', slug: 'diego-calderon', amount: 445, ornament: 'DC' },
   { name: 'Brayan Uribe', slug: 'brayan-uribe', amount: 445, ornament: 'BU' },
   { name: 'Sergio Uribe', slug: 'sergio-uribe', amount: 445, ornament: 'SU' },

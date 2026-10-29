@@ -33,11 +33,6 @@ body{margin:0;background:#071b1d}
 .tree-lights i:nth-child(22){left:86%;top:74%}
 .tree-lights i:nth-child(23){left:96%;top:66%}
 .tree-lights i:nth-child(24){left:2%;top:72%}
-.santa-flight{left:-34rem;width:32rem;filter:drop-shadow(0 10px 8px rgba(0,0,0,.5)) drop-shadow(0 0 14px rgba(191,39,44,.72)) drop-shadow(0 0 30px rgba(121,16,24,.58));animation:santaCross 38s linear 2s infinite;will-change:transform}
-.santa-flight img{display:block;width:100%;height:auto}
-.elf-walk{left:-9rem;width:8rem;filter:drop-shadow(0 8px 5px rgba(0,0,0,.4));animation:elfWalk 38s linear infinite;will-change:transform}
-.elf-walk img{display:block;width:100%;height:auto}
-.elf-two{width:6.8rem;opacity:.88;animation-delay:-19s}
 .ornament-scene{background:#24141c}.ornament-scene:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 38%,rgba(255,214,145,.2),transparent 48%),linear-gradient(180deg,rgba(255,255,255,.04),transparent 65%)}.ornament-scene:after{content:"";position:absolute;inset:auto 0 0;height:25%;background:radial-gradient(ellipse at 50% 100%,rgba(255,255,255,.23),transparent 68%)}.ornament-scene-1{background:linear-gradient(145deg,#772432,#2b1019)}.ornament-scene-2{background:linear-gradient(145deg,#6b355b,#24152f)}.ornament-scene-3{background:linear-gradient(145deg,#274c61,#10232f)}.ornament-scene-4{background:linear-gradient(145deg,#9a493d,#3f1619)}.ornament-scene-5{background:linear-gradient(145deg,#704666,#26182e)}.ornament-scene-6{background:linear-gradient(145deg,#9a6541,#40251d)}.ornament-scene-7{background:linear-gradient(145deg,#2e4268,#10182d)}.ornament-scene-8{background:linear-gradient(145deg,#742938,#2b111a)}.ornament-scene-9{background:linear-gradient(145deg,#7a6251,#30251f)}.ornament-scene-10{background:linear-gradient(145deg,#3f675d,#142e2a)}.ornament-scene-11{background:linear-gradient(145deg,#743f70,#2c1734)}
 .ornament-thread{position:absolute;left:50%;top:0;width:1px;height:29%;background:linear-gradient(#d9ad61,#f2d696);box-shadow:0 0 5px rgba(235,191,112,.3)}.ornament{position:relative;z-index:2;display:grid;width:58%;aspect-ratio:1;place-items:center;border-radius:50%;color:#fff8e8;box-shadow:inset -16px -18px 24px rgba(0,0,0,.3),inset 9px 10px 18px rgba(255,255,255,.22),0 22px 28px rgba(0,0,0,.38);transition:transform .45s cubic-bezier(.2,.8,.2,1)}.guest-card:hover .ornament{transform:translateY(-4px) rotate(2deg)}.ornament:before{content:"";position:absolute;left:50%;top:-17%;width:25%;height:22%;border:1px solid rgba(255,222,151,.7);border-radius:7px 7px 2px 2px;background:linear-gradient(90deg,#98703c,#e3bd70 45%,#8b6334);box-shadow:inset 0 3px 4px rgba(255,255,255,.25);transform:translateX(-50%)}.ornament:after{content:"";position:absolute;inset:5%;border-radius:50%;background:linear-gradient(135deg,rgba(255,255,255,.42),transparent 25%,transparent 62%,rgba(0,0,0,.13));pointer-events:none}.ornament-initials{position:relative;z-index:3;font-size:clamp(1.1rem,3vw,1.65rem);font-weight:800;letter-spacing:-.05em;text-shadow:0 2px 8px rgba(0,0,0,.4)}.ornament-1{background:radial-gradient(circle at 67% 67%,#7f171c 0 5%,transparent 6%),repeating-conic-gradient(from 15deg,transparent 0 10deg,rgba(239,191,104,.6) 11deg 13deg,transparent 14deg 28deg),radial-gradient(circle at 33% 27%,#ee7566,#9d2027 52%,#4f1016)}.ornament-2{background:radial-gradient(circle at 25% 28%,#fff3d1 0 2%,transparent 3%),radial-gradient(circle at 72% 40%,#fff3d1 0 2.2%,transparent 3.2%),radial-gradient(circle at 43% 72%,#fff3d1 0 1.8%,transparent 2.8%),linear-gradient(145deg,#d9b06f,#9f663d 68%)}.ornament-3{border-radius:48% 52% 45% 55%;background:conic-gradient(from 25deg,#8fc1ac,#275f55,#6da18e,#183e3b,#9bcab5,#275f55);box-shadow:inset -18px -20px 30px rgba(0,0,0,.35),inset 10px 9px 15px rgba(255,255,255,.3),0 22px 28px rgba(0,0,0,.4)}.ornament-4{background:repeating-linear-gradient(115deg,transparent 0 13px,rgba(232,186,100,.55) 14px 16px,transparent 17px 31px),radial-gradient(circle at 35% 28%,#c95a4d,#7b1f27 68%)}.ornament-5{background:radial-gradient(circle at 50% 50%,transparent 0 22%,rgba(236,224,201,.68) 23% 25%,transparent 26%),repeating-conic-gradient(from 0deg,rgba(239,229,207,.48) 0 4deg,transparent 5deg 30deg),linear-gradient(145deg,#7aa394,#355f59)}.ornament-6{background:radial-gradient(circle at 24% 28%,rgba(255,232,190,.35) 0 4%,transparent 5%),radial-gradient(circle at 70% 65%,rgba(73,29,24,.28) 0 5%,transparent 6%),radial-gradient(circle at 58% 31%,rgba(255,232,190,.25) 0 3%,transparent 4%),linear-gradient(145deg,#d39661,#8a462f)}.ornament-7{background:radial-gradient(circle at 28% 35%,#f6d27c 0 1.8%,transparent 2.8%),radial-gradient(circle at 67% 27%,#f6d27c 0 1.5%,transparent 2.5%),radial-gradient(circle at 62% 72%,#f6d27c 0 2%,transparent 3%),linear-gradient(145deg,#35526e,#101c3b 70%)}.ornament-8{background:repeating-conic-gradient(from 45deg,rgba(242,198,111,.75) 0 2deg,transparent 3deg 22deg),radial-gradient(circle at 33% 25%,#dc6e62,#8d252e 65%)}.ornament-9{color:#6a352b;background:radial-gradient(ellipse at 50% 78%,#617c4b 0 8%,transparent 9%),radial-gradient(ellipse at 38% 72%,#7c955e 0 7%,transparent 8%),radial-gradient(ellipse at 62% 69%,#4e6e45 0 7%,transparent 8%),linear-gradient(145deg,#fff9e9,#d9c6a9)}.ornament-10{background:repeating-linear-gradient(45deg,transparent 0 18px,rgba(239,195,108,.55) 19px 21px),repeating-linear-gradient(-45deg,transparent 0 18px,rgba(239,195,108,.4) 19px 21px),linear-gradient(145deg,#477662,#173f38)}.ornament-11{background:radial-gradient(circle at 30% 30%,rgba(255,228,191,.65) 0 1%,transparent 2%),radial-gradient(circle at 68% 56%,rgba(255,228,191,.55) 0 1.2%,transparent 2.2%),radial-gradient(circle at 44% 76%,rgba(255,228,191,.7) 0 1%,transparent 2%),linear-gradient(145deg,#9b526e,#4a1d3e 70%)}
 .gallery-button{display:grid;height:2rem;width:2rem;place-items:center;border-radius:999px;border:1px solid rgba(255,255,255,.3);background:rgba(0,0,0,.3);color:white;backdrop-filter:blur(6px);cursor:pointer}
@@ -47,38 +42,10 @@ body{margin:0;background:#071b1d}
 @keyframes treeGlow{0%,100%{opacity:.2;transform:scale(.65)}
 50%{opacity:1;transform:scale(1.25)}
 }
-@keyframes santaCross{0%{transform:translate3d(0,45px,0) scale(.72) rotate(-2deg)}
-14%{transform:translate3d(calc(14vw + 5.46rem),-18px,0) scale(.77) rotate(1deg)}
-30%{transform:translate3d(calc(30vw + 11.7rem),38px,0) scale(.82) rotate(-1deg)}
-48%{transform:translate3d(calc(48vw + 18.72rem),-42px,0) scale(.88) rotate(2deg)}
-66%{transform:translate3d(calc(66vw + 25.74rem),25px,0) scale(.84) rotate(-1deg)}
-84%{transform:translate3d(calc(84vw + 32.76rem),-25px,0) scale(.78) rotate(1deg)}
-100%{transform:translate3d(calc(100vw + 39rem),32px,0) scale(.72) rotate(-2deg)}
-}
-@keyframes elfWalk{0%{transform:translate3d(0,0,0) rotate(-1deg)}
-12.5%{transform:translate3d(calc(12.5vw + 1.625rem),-5px,0) rotate(1.5deg)}
-25%{transform:translate3d(calc(25vw + 3.25rem),0,0) rotate(-1deg)}
-37.5%{transform:translate3d(calc(37.5vw + 4.875rem),-5px,0) rotate(1.5deg)}
-50%{transform:translate3d(calc(50vw + 6.5rem),0,0) rotate(-1deg)}
-62.5%{transform:translate3d(calc(62.5vw + 8.125rem),-5px,0) rotate(1.5deg)}
-75%{transform:translate3d(calc(75vw + 9.75rem),0,0) rotate(-1deg)}
-87.5%{transform:translate3d(calc(87.5vw + 11.375rem),-5px,0) rotate(1.5deg)}
-100%{transform:translate3d(calc(100vw + 13rem),0,0) rotate(-1deg)}
-}
-@media(max-width:640px){.santa-flight{width:20rem;left:-22rem}
-.elf-walk{width:5.5rem;left:-6rem}
-.elf-two{width:4.7rem}
-.tree-lights i{width:3px;height:3px}
-@keyframes santaCross{0%{transform:translate3d(0,25px,0) scale(.76)}
-25%{transform:translate3d(calc(25vw + 6.25rem),-18px,0) scale(.82)}
-50%{transform:translate3d(calc(50vw + 12.5rem),22px,0) scale(.88)}
-75%{transform:translate3d(calc(75vw + 18.75rem),-15px,0) scale(.81)}
-100%{transform:translate3d(calc(100vw + 25rem),18px,0) scale(.75)}
-}
+@media(max-width:640px){.tree-lights i{width:3px;height:3px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-.snow-dot,.tree-lights i,.santa-flight,.elf-walk{animation:none}
-.santa-flight,.elf-walk{display:none}
+.snow-dot,.tree-lights i{animation:none}
 .guest-card{transition:none}
 }
 
