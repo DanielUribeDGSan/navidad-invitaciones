@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { CalendarDays, ChevronLeft, ChevronRight, Clock3, ExternalLink, MapPin, Pause, Play, Snowflake } from 'lucide-react';
+import { CalendarDays, Check, ChevronLeft, ChevronRight, Clock3, ExternalLink, MapPin, Pause, Play, Snowflake } from 'lucide-react';
 import { cabinPhotos as photos, guests } from '../data/guests';
 import BankAccount from './BankAccount';
 import { ElfParade, SantaSky, SoundToggle } from './magic/ChristmasMagic';
@@ -10,7 +10,9 @@ export default function ChristmasPage() {
   const [playing, setPlaying] = useState(false);
 
   const totalCost = 16515.94;
-  const totalPaid = guests.reduce((sum, g) => sum + (g.paid ?? 0), 0);
+  const rawPaid = guests.reduce((sum, g) => sum + (g.paid ?? 0), 0);
+  const isAllPaid = rawPaid >= totalCost;
+  const totalPaid = Math.min(totalCost, rawPaid);
   const totalRemaining = Math.max(0, totalCost - totalPaid);
   const totalProgress = Math.min(100, (totalPaid / totalCost) * 100);
   useEffect(() => {
@@ -119,9 +121,43 @@ export default function ChristmasPage() {
                 <div className="flex gap-3 py-6"><MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#ddb26b]"/><div><Label>Dirección</Label><p className="mt-1 text-xs font-medium leading-5 text-white/85">Doctor Miguel Silva González S/N,<br/>Zurumbeneo, Michoacán, México</p></div></div>
                 <a className="flex h-12 items-center justify-center gap-2 rounded-full bg-[#c45849] text-[10px] font-bold tracking-[.16em] uppercase shadow-[0_10px_25px_rgba(145,55,45,.35)] transition hover:bg-[#da6656]" href="https://maps.app.goo.gl/Uj2xVWX96sSvhEco6" target="_blank" rel="noreferrer">Ir al lugar <ExternalLink className="h-4 w-4"/></a>
                 <div className="my-6 border-t border-white/10"/><div className="flex items-end justify-between"><Label>Costo total</Label><p className="text-xl font-extrabold tracking-[-.04em] text-[#f1cd8c]">{money.format(totalCost)} <span className="text-[9px] font-semibold tracking-wider text-white/40">MXN</span></p></div>
-                <div className="my-4 h-1.5 overflow-hidden rounded-full bg-white/10"><div className="h-full rounded-full bg-[#c95b4b] transition-all duration-700" style={{ width: `${totalProgress}%` }}/></div><div className="flex justify-between"><div><Label>Pagado</Label><b className="text-xs">{money.format(totalPaid)}</b></div><div className="text-right"><Label>Faltante</Label><b className="text-xs">{money.format(totalRemaining)}</b></div></div>
-                <BankAccount />
-                <div className="mt-6 flex items-center gap-3 rounded-2xl border border-[#d8ad65]/20 bg-[#173936] p-4"><CalendarDays className="h-5 w-5 text-[#e2b86f]"/><div><Label>Fecha límite de pago</Label><b className="text-sm">1 de diciembre</b></div></div>
+                <div className="my-4 h-1.5 overflow-hidden rounded-full bg-white/10">
+                  <div
+                    className={`h-full rounded-full transition-all duration-700 ${
+                      isAllPaid
+                        ? 'bg-gradient-to-r from-[#2a9d68] to-[#4ade80] shadow-[0_0_10px_rgba(74,222,128,.5)]'
+                        : 'bg-[#c95b4b]'
+                    }`}
+                    style={{ width: `${totalProgress}%` }}
+                  />
+                </div>
+                <div className="flex justify-between">
+                  <div><Label>Pagado</Label><b className={`text-xs ${isAllPaid ? 'text-[#86efac]' : ''}`}>{money.format(totalPaid)}</b></div>
+                  <div className="text-right"><Label>Faltante</Label><b className="text-xs">{money.format(totalRemaining)}</b></div>
+                </div>
+                {isAllPaid ? (
+                  <div className="mt-5 rounded-2xl border border-[#52b788]/40 bg-[radial-gradient(ellipse_at_top,#14493a_0%,#092620_100%)] p-4 shadow-[0_12px_30px_rgba(0,0,0,.35)]">
+                    <div className="flex items-start gap-3">
+                      <div className="grid h-9 w-9 shrink-0 place-items-center rounded-xl border border-[#52b788]/60 bg-[#165a44] text-[#86efac] shadow-[0_0_14px_rgba(74,222,128,.3)]">
+                        <Check className="h-4 w-4 stroke-[3]" />
+                      </div>
+                      <div className="flex-1">
+                        <div className="flex items-center justify-between gap-2">
+                          <span className="text-[8px] font-extrabold tracking-[.16em] text-[#86efac] uppercase">Cabaña 100% Liquidada</span>
+                          <span className="rounded-full border border-[#52b788]/40 bg-[#0e3b2e] px-2 py-0.5 text-[7px] font-bold tracking-[.12em] text-[#86efac] uppercase">Confirmado</span>
+                        </div>
+                        <p className="mt-1.5 text-[11px] leading-relaxed text-white/75">
+                          Todos los invitados ya completaron su aportación. ¡Nos vemos en Navidad!
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                ) : (
+                  <>
+                    <BankAccount />
+                    <div className="mt-6 flex items-center gap-3 rounded-2xl border border-[#d8ad65]/20 bg-[#173936] p-4"><CalendarDays className="h-5 w-5 text-[#e2b86f]"/><div><Label>Fecha límite de pago</Label><b className="text-sm">1 de diciembre</b></div></div>
+                  </>
+                )}
                 <p className="mt-4 text-[9px] leading-4 text-white/35">* Los importes corresponden únicamente al hospedaje en la cabaña.</p>
               </div>
             </aside>
